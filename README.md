@@ -6,12 +6,13 @@ Drafts I would like comments on, recently published work, notes not intended for
 
 Some drafts I'm working on at the moment, grouped by subject; all need work. Comments very welcome.
 
-**MRC 2022 work.** These drafts share one observation: lenses, monomial polynomials and games are dialectica morphisms whose relations have been forgotten, and putting the relations back gives guarantees.
+**MRC 2022 work.** These drafts share one observation: lenses, monomial polynomials and games are dialectica morphisms whose relations have been forgotten, and putting the relations back gives us guarantees, read in appropriate ways.
 * [Bidirectional Transformations with Predicates](https://github.com/vcvpaiva/Manuscripts/blob/main/Lenses2026-8.pdf), Valeria de Paiva, Sept. 2026. Draft of my version of dialectica lenses. 
 * [Polynomials with Predicates: a Dialectica reading](https://github.com/vcvpaiva/Manuscripts/blob/main/DialPoly-7.pdf), Valeria de Paiva, Nov 2026 version. Draft of my version of predicated polynomials. [blog post](https://logic-forall.blogspot.com/2026/09/polynomials-with-predicate-dialectica.html)
-* [Plays and Payoffs in Dialectica Games](https://github.com/vcvpaiva/Manuscripts/blob/main/GamesWithPayoffs-2.pdf). Oct 2026. Very drafty draft of dialectica games, based on Jeremie Koenig's slides.
+* [Plays and Payoffs in Dialectica Games](https://github.com/vcvpaiva/Manuscripts/blob/main/GamesWithPayoffs-2.pdf). Oct 2026. Draft of dialectica games, based on Jeremie Koenig's slides.
 
-**Partial compilers.** This draft rests on the same observation (partial compilers are dialectica morphisms whose relations have been erased) as the MRC drafts above, although partial compilers were not part of the MRC.
+**Partial compilers.** This draft rests on the same observation (partial compilers are dialectica morphisms whose relations have been erased) as the MRC drafts above although partial compilers were not part of the MRC.
+
 * [Compiling with Counterexamples](https://github.com/vcvpaiva/Manuscripts/blob/main/Compilers2026-v2.pdf), Valeria de Paiva, 2026. draft extending work of Budiu, Galenson and Plotkin, [The Compiler Forest](https://link.springer.com/chapter/10.1007/978-3-642-37036-6_2), 2013. [blog post](https://logic-forall.blogspot.com/2026/09/partial-compilers-and-problems.html), 2011 [slides](https://github.com/vcvpaiva/Manuscripts/blob/main/partialcompilers-120129102620-phpapp01.pdf).
 
 **Dialectica constructions.**
