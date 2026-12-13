@@ -62,14 +62,16 @@ Published papers that are hard to find, retyped with a short preface on notation
 * [A Dialectica Model of the Lambek Calculus](https://github.com/vcvpaiva/Manuscripts/blob/main/OldPapers/lambek-dialectica-ac1991.pdf), Valeria de Paiva, Amsterdam Colloquium, pp. 445–461, 1991.
 * [Categorical Multirelations, Linear Logic and Petri Nets](https://github.com/vcvpaiva/Manuscripts/blob/main/OldPapers/multirelations-TR225.pdf) (1991). Retyped and corrected from Cambridge Computer Laboratory Technical Report UCAM-CL-TR-225 ([original](https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-225.pdf))
 * [Categorical Models for Relevant Logics](https://github.com/vcvpaiva/Manuscripts/blob/main/mere-depaiva-1992.pdf), MC Meré, VCV de Paiva. Panel '92: actas, XVIII Conferencia Latinoamericana de Informática, 771-778, 1992. Retyped from the web, Nov 2026.
+* [Natural Number Objects in Dialectica Categories]() (with Charles Morgan and Samuel G. da Silva) — retyped from [ENTCS 305 (2014) 53–65](http://dx.doi.org/10.1016/j.entcs.2014.06.005); four misprints footnoted, and a forward note to [Parametrised Recursion in Dialectica Categories](ParametrizedNNODial.pdf).
+
   
 Old preprints that disappeared from the web:
-* [Variations on Linear PCF](https://github.com/vcvpaiva/Manuscripts/blob/main/linearPCF.pdf), old preprint with Eike Ritter that 'disappeared' together with my Bham webpage.
+* [Variations on Linear PCF](https://github.com/vcvpaiva/Manuscripts/blob/main/linearPCF.pdf), old preprint with Eike Ritter that 'disappeared' together with my Bham webpage, circa 2000.
 * [On Linear Primitive Recursion](https://github.com/vcvpaiva/Manuscripts/blob/main/lpre.pdf), old preprint with Milly Maietti and Eike Ritter, circa 2000.
 * [Normalization Bounds for Rudimentary Linear Lambda calculus](https://github.com/vcvpaiva/Manuscripts/blob/main/MaiettiICC2002.pdf), Milly Maietti, Eike Ritter and de Paiva, ICC 2002.
-* [A Dialectica Model of State](https://github.com/vcvpaiva/Manuscripts/blob/main/A_dialectica_model_of_state-1.pdf), with Marcelo Correa and Hermann Hauesler, CATS 1996. The non-commutative version is [Linear logic model of state revisited](https://vcvpaiva.github.io/includes/pubs/2014-LL-model.pdf), Logic Journal of the IGPL 22 (5), 791-804, 2014. (both are used in the note on polynomials above).
 * [Syntactic Multicategories and Categorical Combinators for Linear Logic](https://github.com/vcvpaiva/Manuscripts/blob/main/ritter-depaiva1993.pdf) (extended abstract), Eike Ritter and Valeria de Paiva, Computer Laboratory, University of Cambridge, 1993. Submitted to CTCS '93. As written, the multicategories are planar (no exchange); linear logic needs the symmetric version.
-* [Natural Number Objects in Dialectica Categories]() (with Charles Morgan and Samuel G. da Silva) — retyped from [ENTCS 305 (2014) 53–65](http://dx.doi.org/10.1016/j.entcs.2014.06.005); four misprints footnoted, and a forward note to [Parametrised Recursion in Dialectica Categories](ParametrizedNNODial.pdf).
+* [A Dialectica Model of State](https://github.com/vcvpaiva/Manuscripts/blob/main/A_dialectica_model_of_state-1.pdf), with Marcelo Correa and Hermann Hauesler, CATS 1996. The non-commutative version is [Linear logic model of state revisited](https://vcvpaiva.github.io/includes/pubs/2014-LL-model.pdf), Logic Journal of the IGPL 22 (5), 791-804, 2014. (both are used in the note on polynomials above).
+
 
 ## Quadrivium
 
