@@ -32,14 +32,13 @@ Three drafts on type theories for intuitionistic linear logic with two zones of 
 * "Two Negations?" (with Luiz Carlos Pereira and Elaine Pimentel), preprint based on "[Duas negações ecumênicas?](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AYdo1hMAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=AYdo1hMAAAAJ:YXeC4bxG7-IC)"
 
 **Mathematical communities.**
+* [Brazilian Mathematical Community: a brief history](https://doi.org/10.5281/zenodo.21129440), Valeria de Paiva and Mariana Feiteiro Cavalari. preprint at Zenodo. abstract, presented at [7th BRICS Conference in Mathematics](https://sbm.org.br/brics/wp-content/uploads/sites/43/2026/08/Brics_Abstracts_book-1-2.pdf), 2026, page 72. A deliverable on Michael Barany and Valeria de Paiva's ICMS project [BRICS Mathematics: Histories and agendas of mathematics in the context of ‘large emerging economies’](https://sigma.mathsworlds.org/activities/brics-icms/), 2025.
 * [Mapping Category Theory: Growth, Community Structure, and Knowledge Flow](https://github.com/vcvpaiva/Manuscripts/blob/main/ACT_2026_Knowledge_flow-2.pdf), Eugenio Llanos, Julián Angarita, Wilmer Leal, and  Valeria de Paiva. Extended abstract, submitted to ACT 2026. First version presented at the Edinburgh BRICS Mathematics project, 2025. [New version](https://arxiv.org/pdf/2611.40231v1) on the arxiv.
-
-Later: FIL-formatted, Strange Loop note, Small Dialectica Note, Kolmogorov.
 
 ### Recently published
 
 * [Formalizing Mathematics and Making Its Women Visible](https://github.com/vcvpaiva/DialecticaCategories/blob/master/FormalizedMathematicsICM.pdf), Valeria de Paiva, 2026. Appeared in the [CWM Newsletter 15, Aug 2026](https://www.mathunion.org/fileadmin/documents/2026-08/issue15.pdf).
-* [Brazilian Mathematical Community: a brief history](https://doi.org/10.5281/zenodo.21129440), Valeria de Paiva and Mariana Feiteiro Cavalari. preprint at Zenodo. abstract, presented at [7th BRICS Conference in Mathematics](https://sbm.org.br/brics/wp-content/uploads/sites/43/2026/08/Brics_Abstracts_book-1-2.pdf), 2026, page 72. A deliverable on Michael Barany and Valeria de Paiva's ICMS project [BRICS Mathematics: Histories and agendas of mathematics in the context of ‘large emerging economies’](https://sigma.mathsworlds.org/activities/brics-icms/), 2025.
+
 * Dialectica for Constructible Falsity, in the book `Andréa Loparić on Semantics for  Non-Classical Logics: Essays in Honour of Andréa Loparić', (eds. Cezar Mortari; Abilio Rodrigues; Gisele Secco; Elaine Pimentel; Itala D'Ottaviano), with Jose Siqueira, 2025. [Corrected preprint](https://github.com/vcvpaiva/Manuscripts/blob/main/DialStrongNegation-1.pdf).
 
 ### Notes not intended for journals
@@ -50,6 +49,8 @@ Lab notes, recording calculations for, perhaps, future use. [blog post on lab no
 * [Dialectica Constructions over Monoidal Bases](https://github.com/vcvpaiva/Manuscripts/blob/main/DialOverMonoidal.pdf), 2026. For the record, we can do Dial over a smcc with products V, just like we can do Gir with the same assumptions (technical report on multirelations, TR225, 1991). A sensible example is the category of graded sets.
 * [Dialectica over a Topos](https://github.com/vcvpaiva/Manuscripts/blob/main/DialOverTopos.pdf), Nov 2026. Clearly, we can also do Dial over a topos, very much what you'd expect. Hyland's trick for Sets (in my thesis, page 39) no longer works.
 * [Factorization Systems for Dialectica Categories](https://github.com/vcvpaiva/Manuscripts/blob/main/factorization-dialectica.pdf), Nov 2026. For the record: factorization systems on the base category C lift to Gir and, with more care, to Dial.
+
+Later: FIL-formatted, Strange Loop note, Small Dialectica Note, Kolmogorov.
 
 ### Old papers, retyped and corrected
 
