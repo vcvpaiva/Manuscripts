@@ -66,7 +66,7 @@ Published papers that are hard to find, retyped with a short preface on notation
 
   
 Old preprints that disappeared from the web:
-* [Variations on Linear PCF](https://github.com/vcvpaiva/Manuscripts/blob/main/linearPCF.pdf), old preprint with Eike Ritter that 'disappeared' together with my Bham webpage, circa 2000.
+* [Variations on Linear PCF](https://github.com/vcvpaiva/Manuscripts/blob/main/linearPCF.pdf), old preprint with Eike Ritter that 'disappeared' together with my Bham webpage, originally circa 2000.
 * [On Linear Primitive Recursion](https://github.com/vcvpaiva/Manuscripts/blob/main/lpre.pdf), old preprint with Milly Maietti and Eike Ritter, circa 2000.
 * [Normalization Bounds for Rudimentary Linear Lambda calculus](https://github.com/vcvpaiva/Manuscripts/blob/main/MaiettiICC2002.pdf), Milly Maietti, Eike Ritter and de Paiva, ICC 2002.
 * [Syntactic Multicategories and Categorical Combinators for Linear Logic](https://github.com/vcvpaiva/Manuscripts/blob/main/ritter-depaiva1993.pdf) (extended abstract), Eike Ritter and Valeria de Paiva, Computer Laboratory, University of Cambridge, 1993. Submitted to CTCS '93. As written, the multicategories are planar (no exchange); linear logic needs the symmetric version.
