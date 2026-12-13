@@ -62,7 +62,7 @@ Published papers that are hard to find, retyped with a short preface on notation
 * [A Dialectica Model of the Lambek Calculus](https://github.com/vcvpaiva/Manuscripts/blob/main/OldPapers/lambek-dialectica-ac1991.pdf), Valeria de Paiva, Amsterdam Colloquium, pp. 445–461, 1991.
 * [Categorical Multirelations, Linear Logic and Petri Nets](https://github.com/vcvpaiva/Manuscripts/blob/main/OldPapers/multirelations-TR225.pdf) (1991). Retyped and corrected from Cambridge Computer Laboratory Technical Report UCAM-CL-TR-225 ([original](https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-225.pdf))
 * [Categorical Models for Relevant Logics](https://github.com/vcvpaiva/Manuscripts/blob/main/mere-depaiva-1992.pdf), MC Meré, VCV de Paiva. Panel '92: actas, XVIII Conferencia Latinoamericana de Informática, 771-778, 1992. Retyped from the web, Nov 2026.
-* [Natural Number Objects in Dialectica Categories]() (with Charles Morgan and Samuel G. da Silva) — retyped from [ENTCS 305 (2014) 53–65](http://dx.doi.org/10.1016/j.entcs.2014.06.005); four misprints footnoted, and a forward note to [Parametrised Recursion in Dialectica Categories](ParametrizedNNODial.pdf).
+* [Natural Number Objects in Dialectica Categories](https://github.com/vcvpaiva/Manuscripts/blob/main/nno-Dial-2014-retyped.pdf) (with Charles Morgan and Samuel G. da Silva) — retyped from [ENTCS 305 (2014) 53–65](http://dx.doi.org/10.1016/j.entcs.2014.06.005); four misprints footnoted, and a forward note to [Parametrised Recursion in Dialectica Categories](ParametrizedNNODial.pdf).
 
   
 Old preprints that disappeared from the web:
