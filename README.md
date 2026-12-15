@@ -48,7 +48,7 @@ Lab notes, recording calculations for, perhaps, future use. [blog post on lab no
 
 * [Dialectica categories without subobjects](https://github.com/vcvpaiva/Manuscripts/blob/main/DialWithoutSubobjects2.pdf), 2026. For the record, we can do Dial both with subobjects and with maps into a lineale L.
 * [Dialectica Constructions over Monoidal Bases](https://github.com/vcvpaiva/Manuscripts/blob/main/DialOverMonoidal.pdf), 2026. For the record, we can do Dial over a smcc with products V, just like we can do Gir with the same assumptions (technical report on multirelations, TR225, 1991). A sensible example is the category of graded sets.
-* [Dialectica over a Topos](https://github.com/vcvpaiva/Manuscripts/blob/main/DialOverTopos.pdf), Nov 2026. Clearly, we can also do Dial over a topos, very much what you'd expect. Hyland's trick for Sets (in my thesis, page 39) no longer works.
+* [Dialectica over a Topos](https://github.com/vcvpaiva/Manuscripts/blob/main/DialOverTopos.pdf), Nov 2026. Clearly, we can also do Dial over a topos, very much what you'd expect. Hyland's trick for Sets (in my thesis, page 39) no longer works. [blog post]()
 * [Factorization Systems for Dialectica Categories](https://github.com/vcvpaiva/Manuscripts/blob/main/factorization-dialectica.pdf), Nov 2026. For the record: factorization systems on the base category C lift to Gir and, with more care, to Dial.
 
 Later: FIL-formatted, Strange Loop note, Small Dialectica Note, Kolmogorov.
