@@ -9,7 +9,7 @@ Some drafts I'm working on at the moment, grouped by subject; all need work. Com
 **MRC 2022 work.** These drafts share one observation: lenses, monomial polynomials and games are dialectica morphisms whose relations have been forgotten, and putting the relations back gives us guarantees, read in appropriate ways.
 * [Bidirectional Transformations with Predicates](https://github.com/vcvpaiva/Manuscripts/blob/main/Lenses2026-8.pdf), Valeria de Paiva, Sept. 2026. Draft of my version of dialectica lenses, emphasis on BX. The MRC version of dialectica lenses is by [Capucci et al](https://arxiv.org/abs/2403.16388). They put dialectica morphisms, lenses and optics in a single fibrational frame that reaches the dependent and coend cases.
 * [Polynomials with Predicates: a Dialectica reading](https://github.com/vcvpaiva/Manuscripts/blob/main/DialPoly-7.pdf), Valeria de Paiva, Nov 2026 version. Draft of my version of predicated polynomials, [blog post](https://logic-forall.blogspot.com/2026/09/polynomials-with-predicate-dialectica.html). The MRC version is by [Dorta et al.](https://arxiv.org/abs/2305.05655). They file dialectica categories under generalized polynomial categories. The filing keeps the shape and loses the relation, which is the whole of the logic.
-* [Plays and Payoffs in Dialectica Games](https://github.com/vcvpaiva/Manuscripts/blob/main/GamesWithPayoffs-2.pdf). Oct 2026. Draft of dialectica games, based on Jeremie Koenig's slides.
+* [Plays and Payoffs in Dialectica Games](https://github.com/vcvpaiva/Manuscripts/blob/main/GamesWithPayoffs-2.pdf). Oct 2026. Draft of dialectica games, based on Jeremie Koenig's slides for JMM 2023.
 
 **Partial compilers.** This draft rests on the same observation (partial compilers are dialectica morphisms whose relations have been erased) as the MRC drafts above although partial compilers were not part of the MRC.
 
@@ -17,8 +17,8 @@ Some drafts I'm working on at the moment, grouped by subject; all need work. Com
 
 **Dialectica constructions.**
 * [Dialectica Counter Monads](https://github.com/vcvpaiva/Manuscripts/blob/main/CountersMonads-6.pdf), Valeria de Paiva, 2026. very drafty version, generalizing [Dialectica Comonads](https://drops.dagstuhl.de/storage/00lipics/lipics-vol211-calco2021/LIPIcs.CALCO.2021.3/LIPIcs.CALCO.2021.3.pdf), 2021; preparing for Dialectica Landscape.
-
 * [Parametrised Recursion in Dialectica Categories](https://github.com/vcvpaiva/Manuscripts/blob/main/ParametrizedNNODial.pdf), draft with Charles Morgan and Samuel G. da Silva, building on our previous work [Natural number objects in dialectica categories](https://www.sciencedirect.com/science/article/pii/S1571066114000516), ENTCS 2014.
+* [Dialectica Categories over Heyting Algebras](https://arxiv.org/pdf/2607.23430), Colin Bloomfield, Peter Jipsen, Valeria de Paiva, arxiv preprint 2026.
 
 **Linear type theories.** 
 Three drafts on type theories for intuitionistic linear logic with two zones of context, one for linear and one for reusable assumptions: a calculus without the modality, the categorical models of contexts, and strong normalisation.
