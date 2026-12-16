@@ -31,7 +31,7 @@ Three drafts on type theories for intuitionistic linear logic with two zones of 
 * [Linear Logic via Dependency Relations](https://github.com/vcvpaiva/Manuscripts/blob/main/DependentLinearLogicDec.pdf) (with Torben Braüner). The journal version of our CSL '97 paper, which first publishes the complete cut-elimination proof for Full Intuitionistic Linear Logic, including modalities. Written for Tributo a Luiz Carlos Pereira (Série Dissertatio Filosofia, NEPFil online and Editora UFPel), where it will appear in a later volume; [Volume I](https://wp.ufpel.edu.br/nepfil/files/2026/10/SDF_TLCP.pdf) is already out.
 [blog post](https://logic-forall.blogspot.com/2026/12/two-logics-one-semantics-ecumenical.html)
 * [Investigating Duality for CK](https://github.com/vcvpaiva/Manuscripts/blob/main/CKnewNote.pdf), Valeria de Paiva, 2026. draft extending CS4 work in  Alechina et al. 2001.
-* [Linear CK Modalities](), Valeria de Paiva, very drafty draft, Dec 2026.
+* [Linear CK Modalities](https://github.com/vcvpaiva/Manuscripts/blob/main/linear-modalities-note.pdf), Valeria de Paiva, very drafty draft, Dec 2026.
 * [Ecumenical Hyperdoctrines](https://github.com/vcvpaiva/Manuscripts/blob/main/ecumenical-hyperdoctrines.pdf), Valeria de Paiva, 2026. A drafty hyperdoctrine model for Prawitz' Ecumenical Logic.
 * "Two Negations?" (with Luiz Carlos Pereira and Elaine Pimentel), preprint based on "[Duas negações ecumênicas?](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AYdo1hMAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=AYdo1hMAAAAJ:YXeC4bxG7-IC)"
 
