@@ -37,7 +37,7 @@ Three drafts on type theories for intuitionistic linear logic with two zones of 
 
 **Mathematical communities.**
 * [Brazilian Mathematical Community: a brief history](https://doi.org/10.5281/zenodo.21129440), Valeria de Paiva and Mariana Feiteiro Cavalari. preprint at Zenodo. abstract, presented at [7th BRICS Conference in Mathematics](https://sbm.org.br/brics/wp-content/uploads/sites/43/2026/08/Brics_Abstracts_book-1-2.pdf), 2026, page 72. A deliverable on Michael Barany and Valeria de Paiva's ICMS project [BRICS Mathematics: Histories and agendas of mathematics in the context of ‘large emerging economies’](https://sigma.mathsworlds.org/activities/brics-icms/), 2025.
-* [Mapping Category Theory: Growth, Community Structure, and Knowledge Flow](https://github.com/vcvpaiva/Manuscripts/blob/main/ACT_2026_Knowledge_flow-2.pdf), Eugenio Llanos, Julián Angarita, Wilmer Leal, and  Valeria de Paiva. Extended abstract, submitted to ACT 2026. First version presented at the Edinburgh BRICS Mathematics project, 2025. [New version](https://arxiv.org/pdf/2611.40231v1) on the arxiv.
+* [Mapping Category Theory: Growth, Community Structure, and Knowledge Flow](https://github.com/vcvpaiva/Manuscripts/blob/main/ACT_2026_Knowledge_flow-2.pdf), Eugenio Llanos, Julián Angarita, Wilmer Leal, and  Valeria de Paiva. Extended abstract, submitted to ACT 2026. First version presented at the Edinburgh BRICS Mathematics project, 2025. New version on arXiv, [arXiv:2611.40231v1](https://arxiv.org/pdf/2611.40231v1).
 
 ### Recently published
 
