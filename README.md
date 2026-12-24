@@ -32,7 +32,7 @@ Three drafts on type theories for intuitionistic linear logic with two zones of 
 [blog post](https://logic-forall.blogspot.com/2026/12/dependencies-constructivity-and-old.html), [arXiv:2612.00101](https://arxiv.org/abs/2612.00101](https://logic-forall.blogspot.com/2026/12/dependencies-constructivity-and-old.html)).
 * [Investigating Duality for CK](https://github.com/vcvpaiva/Manuscripts/blob/main/CKnewNote.pdf), Valeria de Paiva, 2026. draft extending CS4 work in  Alechina et al. 2001.
 * [Linear CK Modalities](https://github.com/vcvpaiva/Manuscripts/blob/main/linear-modalities-note.pdf), Valeria de Paiva, very drafty draft, Dec 2026.
-* [Ecumenical Hyperdoctrines](https://github.com/vcvpaiva/Manuscripts/blob/main/ecumenical-hyperdoctrines.pdf), Valeria de Paiva, 2026. A drafty hyperdoctrine model for Prawitz' Ecumenical Logic.
+* [Ecumenical Hyperdoctrines](https://github.com/vcvpaiva/Manuscripts/blob/main/ecumenical-hyperdoctrines.pdf), Valeria de Paiva, 2026. A drafty hyperdoctrine model for Prawitz' Ecumenical Logic, but with a [blog post]().
 * "Two Negations?" (with Luiz Carlos Pereira and Elaine Pimentel), preprint based on "[Duas negações ecumênicas?](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AYdo1hMAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=AYdo1hMAAAAJ:YXeC4bxG7-IC)"
 
 **Mathematical communities.**
