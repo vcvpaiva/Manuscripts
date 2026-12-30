@@ -56,6 +56,7 @@ Lab notes, recording calculations for, perhaps, future use. [blog post on lab no
 * [Dialectica over a Topos](https://github.com/vcvpaiva/Manuscripts/blob/main/dialectica-over-a-topos.pdf), Dec 2026. Clearly, we can also do Dial over a topos, very much what you'd expect. Hyland's trick for Sets (in my thesis, page 39) no longer works. [blog post](https://logic-forall.blogspot.com/2026/12/dialectica-over-topos-what-can-we-say.html)
 * [Dialectica for Vector and Topological Spaces](https://github.com/vcvpaiva/Manuscripts/blob/main/vector-topological-dialectica.pdf), Dec 2026. All Chu spaces, over any set K, live in Gir with the same maps, if the relations take values in the subsets of K. So vector spaces, topological spaces and coherence spaces are all there. With the order of the real numbers we also get convex functions and their subgradients.
 * [Dialectica Functors](https://github.com/vcvpaiva/Manuscripts/blob/main/dialectica-functors.pdf), Dec 2026. The Dialectica construction has several parameters. What happens when we change the base category, or the lineale? Which connectives are preserved? Also, functors and natural transformations with a forward and a backward part, when witnesses and counterexamples are categories.
+  
 Later: FIL-formatted, Strange Loop note, Small Dialectica Note, Kolmogorov.
 
 ### Old papers, retyped and corrected
